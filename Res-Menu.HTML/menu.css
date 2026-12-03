@@ -1,0 +1,178 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: black;
+    color: white;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+    margin: 0;
+    color: #080808;
+    background-color: #F3D52B;
+}
+
+.nav1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#rb {
+    font-size: 200%;
+    font-family: serif;
+    margin: 0;
+}
+
+hr {
+    margin: 5px 10px;
+}
+
+#biri1 {
+    width: 400px;
+    height: 200px;
+}
+
+.om {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.om h1 {
+    color: #F3D52B;
+}
+
+.gallery {
+    display: inline-block;
+    border: 1px solid rgb(247, 190, 20);
+    background-color: #F5E6C8;
+    color: #080808;
+    margin: 15px;
+    width: 180px;
+    text-align: center;
+    padding: 5px;
+}
+
+.gallery img {
+    width: 160px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.gallery .description {
+    padding: 2px;
+    text-align: center;
+    font-size: 12px;
+    line-height: normal;
+}
+
+.gallery p {
+    font-size: 10px;
+    margin: 2px;
+}
+
+.gallery h4 {
+    color: red;
+    font-size: 12px;
+    margin: 2px;
+}
+
+.gallery button {
+    font-size: 10px;
+    padding: 2px 8px;
+    cursor: pointer;
+}
+
+.on {
+    border-radius: 7px;
+}
+
+/* Bottom Section Fitting */
+.table {
+    width: 100%;
+    margin: 10px 0;
+    padding: 0 15px;
+    font-size: 14px;
+    border-spacing: 10px 0;
+}
+
+.table > tbody > tr > td {
+    vertical-align: top;
+}
+
+.c1 {
+    border: 1px solid gold;
+    width: 400px;
+    min-height: 360px;
+    padding: 15px 20px;
+    overflow-wrap: break-word;
+}
+
+.c2 {
+    border: 1px solid gold;
+    width: 500px;
+    min-height: 360px;
+    padding: 15px 20px;
+    overflow-wrap: break-word;
+}
+
+.c1 h2, .c2 h1 {
+    margin-top: 0;
+}
+
+.c1 table {
+    width: 100%;
+    border-spacing: 0 8px;
+}
+
+.c1 input[type="text"],
+.c1 input[type="number"],
+.c1 select,
+.c1 textarea {
+    width: 100%;
+    max-width: 210px;
+    padding: 4px;
+}
+
+.c1 input[type="number"][max="15"] {
+    width: 75px;
+}
+
+#b1, #b2 {
+    border-radius: 5px;
+}
+
+#res {
+    border: 2px solid rgb(7, 0, 0);
+    border-radius: 15px;
+    padding: 3px;
+    width: 80px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#res:hover {
+    border-color: rgb(255, 50, 50);
+    background-color: rgb(245, 63, 63);
+}
+
+#sub {
+    border: 2px solid rgb(7, 0, 0);
+    border-radius: 15px;
+    padding: 3px;
+    width: 80px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+#sub:hover {
+    border-color: rgb(20, 140, 252);
+    background-color: rgb(51, 224, 255);
+}
